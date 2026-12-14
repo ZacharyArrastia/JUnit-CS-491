@@ -21,3 +21,7 @@ Nine JUnit 4 tests for `Factorial.factorial(n)`, valid for n from 0 to 12, using
 1. Install the Extension Pack for Java.
 2. Open the `Junit` folder and then `junitdemo/FactorialTest.java`.
 3. In the Testing view, choose Enable Java Tests > JUnit, then Run Tests.
+
+### Results
+
+![JUnit results: 9 of 9 tests passing](Junit/junit-results.png)
